@@ -1,4 +1,4 @@
-# Poker Game Lab
+# Poker Game
 
 ## Overview
 
