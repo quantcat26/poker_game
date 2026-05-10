@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "poker-hand-utils": "^1.0.8"
+  }
+}
